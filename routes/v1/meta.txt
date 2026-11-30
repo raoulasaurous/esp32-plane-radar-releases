@@ -1,11 +1,11 @@
 #vrs1 meta
-dataset 20261123
+dataset 20261130
 source https://github.com/vradarserver/standing-data
-commit d8fc6dd858816e27fcdd1b7ed4ac650f66eedae9
-routes 629842
-airlines 1528
-files 8252
-bytes 9545080
+commit cfd76df120924a9c3cfc0a9cde2bb3bd6b5cf928
+routes 630489
+airlines 1530
+files 8261
+bytes 9555648
 max_file 24314
 dropped_callsign 60
 dropped_airports 19

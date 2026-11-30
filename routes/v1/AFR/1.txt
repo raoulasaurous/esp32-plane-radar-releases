@@ -1,2 +1,2 @@
-#vrs1 20261025 split
-1,KJFK-EPWA
+#vrs1 20261130 split
+1,KJFK-LFPG
